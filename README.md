@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="_rootx_ — Backend & Full-Stack Developer" width="100%" />
+  <img src="assets/profile-banner.svg" alt="#Rootx — Backend & Full-Stack Developer" width="100%" />
 </div>
 
 <div align="center">
@@ -9,7 +9,7 @@
 
 </div>
 
-## Hi, I'm _rootx_ 👋
+## Hi, I'm #Rootx 👋
 
 I build **real-time data platforms, bots and developer tools**. I like systems that stay fast under load: queues, caching, WebSockets, SQLite/WAL and clean operational boundaries.
 
@@ -76,7 +76,7 @@ A practical media toolbox for creators: download, convert, compress, cut and gen
 
 <br />
 
-## Merhaba, ben _rootx_ 👋
+## Merhaba, ben #Rootx 👋
 
 **Gerçek zamanlı veri platformları, botlar ve geliştirici araçları** geliştiriyorum. Yük altında hızlı kalan sistemleri seviyorum: kuyruklar, cache, WebSocket, SQLite/WAL ve temiz servis ayrımı.
 
