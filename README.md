@@ -7,7 +7,6 @@
 [![Website](https://img.shields.io/badge/Website-thisrootx.online-0f172a?style=for-the-badge&logo=googlechrome&logoColor=39ff88)](https://www.thisrootx.online/)
 [![KickStatz](https://img.shields.io/badge/Live-kickstatz.xyz-052e1b?style=for-the-badge&logo=googlechrome&logoColor=39ff88)](https://kickstatz.xyz)
 [![GitHub](https://img.shields.io/badge/GitHub-MARGINALBUTROOT-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MARGINALBUTROOT)
-[![Email](https://img.shields.io/badge/Email-contact-1d4ed8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
 
 </div>
 
@@ -19,7 +18,7 @@ I build **real-time data platforms, bots and developer tools**. I like systems t
 - 🧠 Interested in backend architecture, realtime data pipelines and automation.
 - 🛠️ I ship with **Node.js, Python, SQLite, WebSockets and Linux**.
 - 🌍 Website: [thisrootx.online](https://www.thisrootx.online/)
-- 📫 Contact: [your.email@example.com](mailto:your.email@example.com)
+- 📫 Contact: [thisrootx.online](https://www.thisrootx.online/)
 
 ---
 
@@ -86,7 +85,7 @@ A practical media toolbox for creators: download, convert, compress, cut and gen
 - 🧠 Backend mimarisi, realtime veri hatları ve otomasyon ilgimi çekiyor.
 - 🛠️ **Node.js, Python, SQLite, WebSocket ve Linux** ile üretiyorum.
 - 🌍 Website: [thisrootx.online](https://www.thisrootx.online/)
-- 📫 İletişim: [your.email@example.com](mailto:your.email@example.com)
+- 📫 İletişim: [thisrootx.online](https://www.thisrootx.online/)
 
 ### Öne çıkan projeler
 
@@ -111,6 +110,6 @@ A practical media toolbox for creators: download, convert, compress, cut and gen
 <div align="center">
 
 **Open to backend / full-stack opportunities.**  
-[Website](https://www.thisrootx.online/) · [KickStatz](https://kickstatz.xyz) · [Email](mailto:your.email@example.com)
+[Website](https://www.thisrootx.online/) · [KickStatz](https://kickstatz.xyz) · [GitHub](https://github.com/MARGINALBUTROOT)
 
 </div>
