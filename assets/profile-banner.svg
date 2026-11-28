@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="_rootx_ — Backend &amp; Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070d"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#39ff88"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <rect width="1200" height="280" fill="url(#grid)"/>
+  <circle cx="1010" cy="30" r="150" fill="#39ff88" opacity="0.10" filter="url(#glow)"/>
+  <circle cx="1140" cy="260" r="130" fill="#22d3ee" opacity="0.10" filter="url(#glow)"/>
+
+  <text x="80" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" fill="#f8fafc">_rootx_</text>
+  <text x="82" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#94a3b8">Backend &amp; Full-Stack Developer</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#d1fae5">
+    <rect x="82" y="190" rx="16" width="116" height="32" fill="#052e1b" stroke="#39ff88" stroke-opacity="0.45"/>
+    <text x="140" y="211" text-anchor="middle">KickStatz</text>
+
+    <rect x="210" y="190" rx="16" width="126" height="32" fill="#052e1b" stroke="#39ff88" stroke-opacity="0.45"/>
+    <text x="273" y="211" text-anchor="middle">Discord Bots</text>
+
+    <rect x="348" y="190" rx="16" width="132" height="32" fill="#052e1b" stroke="#39ff88" stroke-opacity="0.45"/>
+    <text x="414" y="211" text-anchor="middle">Realtime Data</text>
+  </g>
+
+  <text x="1120" y="248" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#64748b">github.com/MARGINALBUTROOT</text>
+</svg>
