@@ -4,7 +4,6 @@
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-thisrootx.online-0f172a?style=for-the-badge&logo=googlechrome&logoColor=39ff88)](https://www.thisrootx.online/)
 [![KickStatz](https://img.shields.io/badge/Live-kickstatz.xyz-052e1b?style=for-the-badge&logo=googlechrome&logoColor=39ff88)](https://kickstatz.xyz)
 [![GitHub](https://img.shields.io/badge/GitHub-MARGINALBUTROOT-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MARGINALBUTROOT)
 
@@ -17,8 +16,8 @@ I build **real-time data platforms, bots and developer tools**. I like systems t
 - 🔭 Currently building **KickStatz** — a Kick analytics and live chat archive platform.
 - 🧠 Interested in backend architecture, realtime data pipelines and automation.
 - 🛠️ I ship with **Node.js, Python, SQLite, WebSockets and Linux**.
-- 🌍 Website: [thisrootx.online](https://www.thisrootx.online/)
-- 📫 Contact: [thisrootx.online](https://www.thisrootx.online/)
+- 🔗 Projects: [KickStatz](https://kickstatz.xyz)
+- 💬 GitHub: [MARGINALBUTROOT](https://github.com/MARGINALBUTROOT)
 
 ---
 
@@ -84,8 +83,8 @@ A practical media toolbox for creators: download, convert, compress, cut and gen
 - 🔭 Şu an **KickStatz** üzerinde çalışıyorum — Kick analitiği ve canlı sohbet arşivi platformu.
 - 🧠 Backend mimarisi, realtime veri hatları ve otomasyon ilgimi çekiyor.
 - 🛠️ **Node.js, Python, SQLite, WebSocket ve Linux** ile üretiyorum.
-- 🌍 Website: [thisrootx.online](https://www.thisrootx.online/)
-- 📫 İletişim: [thisrootx.online](https://www.thisrootx.online/)
+- 🔗 Projeler: [KickStatz](https://kickstatz.xyz)
+- 💬 GitHub: [MARGINALBUTROOT](https://github.com/MARGINALBUTROOT)
 
 ### Öne çıkan projeler
 
@@ -110,6 +109,6 @@ A practical media toolbox for creators: download, convert, compress, cut and gen
 <div align="center">
 
 **Open to backend / full-stack opportunities.**  
-[Website](https://www.thisrootx.online/) · [KickStatz](https://kickstatz.xyz) · [GitHub](https://github.com/MARGINALBUTROOT)
+[KickStatz](https://kickstatz.xyz) · [GitHub](https://github.com/MARGINALBUTROOT)
 
 </div>
