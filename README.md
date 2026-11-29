@@ -11,7 +11,7 @@
 
 ## Hi, I'm #Rootx 👋
 
-I build **real-time data platforms, bots and developer tools**. I like systems that stay fast under load: queues, caching, WebSockets, SQLite/WAL and clean operational boundaries.
+I build **web apps, automation and real-time data systems**. I like systems that stay fast under load: queues, caching, WebSockets, SQLite/WAL and clean operational boundaries.
 
 - 🔭 Currently building **KickStatz** — a Kick analytics and live chat archive platform.
 - 🧠 Interested in backend architecture, realtime data pipelines and automation.
@@ -78,7 +78,7 @@ A practical media toolbox for creators: download, convert, compress, cut and gen
 
 ## Merhaba, ben #Rootx 👋
 
-**Gerçek zamanlı veri platformları, botlar ve geliştirici araçları** geliştiriyorum. Yük altında hızlı kalan sistemleri seviyorum: kuyruklar, cache, WebSocket, SQLite/WAL ve temiz servis ayrımı.
+**Web uygulamaları, otomasyon ve gerçek zamanlı veri sistemleri** geliştiriyorum. Yük altında hızlı kalan sistemleri seviyorum: kuyruklar, cache, WebSocket, SQLite/WAL ve temiz servis ayrımı.
 
 - 🔭 Şu an **KickStatz** üzerinde çalışıyorum — Kick analitiği ve canlı sohbet arşivi platformu.
 - 🧠 Backend mimarisi, realtime veri hatları ve otomasyon ilgimi çekiyor.
