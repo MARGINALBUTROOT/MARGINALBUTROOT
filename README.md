@@ -50,6 +50,19 @@ I build **web apps, automation and real-time data systems**. I like systems that
 
 ---
 
+## 🎯 Learning path (2026)
+
+I'm building a security foundation alongside product work:
+
+- **Cisco NetAcad** — Introduction to Cybersecurity
+- **Fortinet** — NSE 1 / NSE 2
+- **freeCodeCamp** — Back End Development and APIs
+- **PortSwigger** — Web Security Academy labs
+
+[Full learning plan and verification links](CERTIFICATIONS.md)
+
+---
+
 ## What I'm building
 
 ### KickStatz
@@ -101,6 +114,15 @@ A practical media toolbox for creators: download, convert, compress, cut and gen
 - **KickStatz:** Webhook + realtime sohbet toplama, 25M+ mesaj arşivi, izleyici/yayıncı arama, günlük trendler, Discord entegrasyonu ve gizlilik odaklı tasarım.
 - **RootX:** Discord slash komutları, antibot, automod, log sistemi, özel komutlar ve web paneli.
 - **OmniTool:** İndirme, dönüştürme, sıkıştırma, kesme ve video oluşturma özellikleri.
+
+### 🎯 2026 öğrenme planı
+
+- **Cisco NetAcad** — Introduction to Cybersecurity
+- **Fortinet** — NSE 1 / NSE 2
+- **freeCodeCamp** — Back End Development and APIs
+- **PortSwigger** — Web Security Academy lab’leri
+
+[Detaylı plan ve doğrulama linkleri](CERTIFICATIONS.md)
 
 </details>
 
