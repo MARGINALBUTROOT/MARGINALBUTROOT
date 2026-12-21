@@ -25,14 +25,14 @@
   <text x="82" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#94a3b8">Backend &amp; Full-Stack Developer</text>
 
   <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#d1fae5">
-    <rect x="82" y="190" rx="16" width="116" height="32" fill="#052e1b" stroke="#39ff88" stroke-opacity="0.45"/>
-    <text x="140" y="211" text-anchor="middle">KickStatz</text>
+    <rect x="82" y="190" rx="16" width="136" height="32" fill="#052e1b" stroke="#39ff88" stroke-opacity="0.45"/>
+    <text x="150" y="211" text-anchor="middle">Real-Time Data</text>
 
-    <rect x="210" y="190" rx="16" width="126" height="32" fill="#052e1b" stroke="#39ff88" stroke-opacity="0.45"/>
-    <text x="273" y="211" text-anchor="middle">Discord Bots</text>
+    <rect x="228" y="190" rx="16" width="126" height="32" fill="#052e1b" stroke="#39ff88" stroke-opacity="0.45"/>
+    <text x="291" y="211" text-anchor="middle">Discord Bots</text>
 
-    <rect x="348" y="190" rx="16" width="190" height="32" fill="#052e1b" stroke="#39ff88" stroke-opacity="0.45"/>
-    <text x="443" y="211" text-anchor="middle">Web Apps &amp; Automation</text>
+    <rect x="364" y="190" rx="16" width="190" height="32" fill="#052e1b" stroke="#39ff88" stroke-opacity="0.45"/>
+    <text x="459" y="211" text-anchor="middle">Web Apps &amp; Automation</text>
   </g>
 
   <text x="1120" y="248" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#64748b">github.com/MARGINALBUTROOT</text>
